@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="120" alt="AWS" />
+</p>
+
 ```text
  ____                                ____  _               
 |  _ \ ___ _ __   __ _ _ __         |  _ \(_)_ __ ___  ___ 
