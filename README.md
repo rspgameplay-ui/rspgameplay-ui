@@ -1,27 +1,6 @@
-```text
- ____                                ____  _                      ▄▄▄       █     █░  ██████ 
-|  _ \ ___ _ __   __ _ _ __         |  _ \(_)_ __ ___  ___       ▒████▄    ▓█░ █ ░█░▒██    ▒ 
-| |_) / _ \ '_ \ / _` | '_ \        | |_) | | '__/ _ \/ __|      ▒██  ▀█▄  ▒█░ █ ░█ ░ ▓██▄   
-|  _ <  __/ | | | (_| | | | |       |  __/| | | |  __/\__ \      ░██▄▄▄▄██ ░█░ █ ░█   ▒   ██▒
-|_| \_\___|_| |_|\__,_|_| |_|       |_|   |_|_|  \___||___/       ▓█   ▓██▒░░██▒██▓ ▒██████▒▒
-                                                                  ▒▒   ▓▒█░░ ▓░▒ ▒  ▒ ▒▓▒ ▒ ░
-                                                                   ▒   ▒▒ ░  ▒ ░ ░  ░ ░▒  ░ ░
-                                                                   ░   ▒     ░   ░  ░  ░  ░  
-                                                                       ░  ░    ░          ░  
-
-+------------------------------------------------------------------+
-| (x) (-) (+)                ~/about.txt                           |
-+------------------------------------------------------------------+
-| Software Engineer · AI Systems & Cloud Architecture              |
-| AWS Student Builder Leader                                       |
-|                                                                  |
-| Building self-hosted, privacy-first AI systems, distributed      |
-| media pipelines, and cloud-native backend architectures.         |
-|                                                                  |
-| Creator of ViceScale Local — open-source 9:16 AI video clipper.  |
-| - @rspgameplay-ui                                                |
-+------------------------------------------------------------------+
-```
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Renan Pires — AWS Student Builder Leader" />
+</p>
 
 ### `01` STACK
 
@@ -30,7 +9,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-181717?style=flat-square&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-181717?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-181717?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-181717?style=flat-square&logo=amazonaws&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-181717?style=flat-square&logo=supabase&logoColor=white)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-181717?style=flat-square&logo=ffmpeg&logoColor=white)
 
