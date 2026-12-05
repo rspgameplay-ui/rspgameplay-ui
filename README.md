@@ -1,23 +1,28 @@
-<p align="center"><img src="assets/matrix-banner.svg?v=3" width="100%" alt="Renan Pires"/></p>
+# Renan Silva Pires
 
-<p align="center"><img src="assets/terminal.svg?v=3" width="100%" alt="renan@pires neofetch"/></p>
+**Software Engineer · AI Systems & Backend Automation**
 
-<p align="center"><img src="assets/sobre.svg?v=3" width="100%" alt="renan@pires:~$ cat sobre_mim.txt"/></p>
+I build self-hosted, privacy-first software and automated media pipelines—focused on local AI inference, distributed task processing, and clean full-stack architecture.
 
-<p align="center"><img src="assets/stack.svg?v=3" width="100%" alt="renan@pires:~$ ls ./stack"/></p>
+---
 
-<p align="center"><img src="assets/experiencia.svg?v=3" width="100%" alt="renan@pires:~$ cat experiencia.log"/></p>
+### Featured Project
 
-<p align="center"><img src="assets/atualmente.svg?v=3" width="100%" alt="renan@pires:~$ ps aux | grep atualmente"/></p>
+- **[ViceScale Local](https://github.com/rspgameplay-ui/vicescale-local)** — Open-source, self-hosted AI video clipper for 9:16 vertical short-form content (YouTube Shorts, TikTok, Reels). Runs `faster-whisper`, `Ollama`, `MediaPipe`, `Demucs`, and `FFmpeg` locally with a `FastAPI` + `Celery` worker and a `Next.js` studio dashboard.
 
-<p align="center"><img src="assets/principios.svg?v=3" width="100%" alt="renan@pires:~$ cat principios.md"/></p>
+---
 
-<p align="center"><img src="assets/contato.svg?v=3" width="100%" alt="renan@pires:~$ echo $CONTATO"/></p>
+### Core Stack
 
-<p align="center">
+- **Backend & Automation:** Python, FastAPI, Celery, Redis, Node.js, TypeScript
+- **AI & Media Pipelines:** Ollama, faster-whisper, MediaPipe, OpenCV, Demucs, FFmpeg, Coqui XTTS-v2
+- **Frontend & Data:** Next.js, React, Tailwind CSS, Supabase (PostgreSQL, Edge Functions)
+- **Infrastructure:** Docker, Docker Compose, Linux, GitHub Actions
 
-[LinkedIn](https://www.linkedin.com/in/renansilvapires/) · [Email](mailto:rspgameplay@gmail.com) · [GitHub](https://github.com/rspgameplay-ui)
+---
 
-</p>
+### Connect
 
-<p align="center"><img src="assets/matrix-footer.svg?v=3" width="100%" alt="matrix"/></p>
+- **LinkedIn:** [linkedin.com/in/renansilvapires](https://www.linkedin.com/in/renansilvapires/)
+- **Email:** [rspgameplay@gmail.com](mailto:rspgameplay@gmail.com)
+- **GitHub:** [github.com/rspgameplay-ui](https://github.com/rspgameplay-ui)
